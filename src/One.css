@@ -1,0 +1,14 @@
+#demo{
+    color: darkblue;
+    border: 6px solid red;
+    padding: 10px;
+    text-align: center;
+    margin: 10px;
+    font-size: 30px;
+    background-color: orange;
+    font-style: italic;
+}
+
+.image{
+    border: 10px solid yellow;
+}
